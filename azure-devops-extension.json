@@ -1,0 +1,42 @@
+{
+    "manifestVersion": 1,
+    "id": "samples",
+    "publisher": "TharunMakala",
+    "version": "1.0.485",
+    "name": "Sample Extension - Tharun",
+    "public": false,
+    "description": "Azure DevOps extension sample",
+    "categories": [
+        "Azure Pipelines"
+    ],
+    "targets": [
+        {
+            "id": "Microsoft.VisualStudio.Services"
+        }
+    ],
+    "icons": {
+        "default": "logo.png"
+    },
+    "content": {
+        "details": {
+            "path": "overview.md"
+        }
+    },
+    "files": [
+        {
+            "path": "static",
+            "addressable": true
+        },
+        {
+            "path": "dist",
+            "addressable": true
+        },
+        {
+            "path": "logo.png",
+            "addressable": true
+        }
+    ],
+    "scopes":[
+        "vso.code"
+    ]
+}
